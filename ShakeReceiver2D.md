@@ -38,38 +38,6 @@ var shake_values = shaker_receiver.get_value()
 
 Return value: `Array[Vector2]` containing position_offset, rotation_offset, and scale_offset
 
-# on_area_entered
-
-Called when an area enters the receiver's area.
-
-Syntax:
-| Parameter | Type   | Description      |
-|-----------|--------|------------------|
-| area      | Area2D | The entered area |
-
-Example:
-```gdscript
-shaker_receiver.on_area_entered(some_area)
-```
-
-Return value: None
-
-# on_area_exited
-
-Called when an area exits the receiver's area.
-
-Syntax:
-| Parameter | Type   | Description     |
-|-----------|--------|-----------------|
-| area      | Area2D | The exited area |
-
-Example:
-```gdscript
-shaker_receiver.on_area_exited(some_area)
-```
-
-Return value: None
-
 ## Inner Class: EmitterData
 
 This inner class is used to store data for each emitter affecting the receiver.
