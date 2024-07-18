@@ -6,10 +6,13 @@ This documentation was created with the assistance of AI to ensure comprehensive
 
 # Guides
 
-Currently, there are no specific guides or tutorials available for the Godot Shaker plugin. As the community grows and users create tutorials, they will be added here to help you get started with the plugin and explore its features in depth.
+As the community grows and users create tutorials, they will be added here to help you get started with the plugin and explore its features in depth.
 
 Stay tuned for future updates, and feel free to contribute your own guides or tutorials to help fellow Godot developers!
-
+<!-- Grid -->
+| [![Video Thumbnail](https://i9.ytimg.com/vi/3BrYFAetCyo/hqdefault_custom_1.jpg?sqp=CPTi5LQG-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYWyATKH8wDw==&rs=AOn4CLDrv0g0JAOhJnG9ZINbgKQnNGyY4Q)](https://www.youtube.com/watch?v=3BrYFAetCyo) |
+| --- |
+| 🇵🇹 **[Seus PROBLEMAS com SHAKE nos jogos acabaram](https://www.youtube.com/watch?v=3BrYFAetCyo)** |
 # Pages
 
 Here's a list of available wiki pages for the Godot Shaker plugin:
