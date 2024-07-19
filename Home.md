@@ -10,7 +10,7 @@ As the community grows and users create tutorials, they will be added here to he
 
 Stay tuned for future updates, and feel free to contribute your own guides or tutorials to help fellow Godot developers!
 <!-- Grid -->
-| [![Video Thumbnail](https://i9.ytimg.com/vi/3BrYFAetCyo/hqdefault_custom_1.jpg?sqp=CPTi5LQG-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYWyATKH8wDw==&rs=AOn4CLDrv0g0JAOhJnG9ZINbgKQnNGyY4Q)](https://www.youtube.com/watch?v=3BrYFAetCyo) |
+| [![Video Thumbnail](https://github.com/user-attachments/assets/f2f5d89c-c643-4d89-b6b2-4fd618c9b016)](https://www.youtube.com/watch?v=3BrYFAetCyo) |
 | --- |
 | 🇵🇹 **[Seus PROBLEMAS com SHAKE nos jogos acabaram](https://www.youtube.com/watch?v=3BrYFAetCyo)** |
 # Pages
