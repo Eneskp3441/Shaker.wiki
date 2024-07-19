@@ -12,7 +12,7 @@ Stay tuned for future updates, and feel free to contribute your own guides or tu
 <!-- Grid -->
 | [![Video Thumbnail](https://github.com/user-attachments/assets/f2f5d89c-c643-4d89-b6b2-4fd618c9b016)](https://www.youtube.com/watch?v=3BrYFAetCyo) |
 | --- |
-| 🇵🇹 **[Seus PROBLEMAS com SHAKE nos jogos acabaram](https://www.youtube.com/watch?v=3BrYFAetCyo)** |
+| **[Seus PROBLEMAS com SHAKE nos jogos acabaram](https://www.youtube.com/watch?v=3BrYFAetCyo)** |
 # Pages
 
 Here's a list of available wiki pages for the Godot Shaker plugin:
