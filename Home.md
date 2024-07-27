@@ -5,7 +5,6 @@ Welcome to the Godot Shaker plugin documentation! This plugin provides a powerfu
 This documentation was created with the assistance of AI to ensure comprehensive and clear information for all users. We hope you find it helpful in implementing shake effects in your Godot projects.
 
 # Guides
-![image]()
 
 As the community grows and users create tutorials, they will be added here to help you get started with the plugin and explore its features in depth.
 
