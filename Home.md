@@ -5,14 +5,15 @@ Welcome to the Godot Shaker plugin documentation! This plugin provides a powerfu
 This documentation was created with the assistance of AI to ensure comprehensive and clear information for all users. We hope you find it helpful in implementing shake effects in your Godot projects.
 
 # Guides
+![image]()
 
 As the community grows and users create tutorials, they will be added here to help you get started with the plugin and explore its features in depth.
 
 Stay tuned for future updates, and feel free to contribute your own guides or tutorials to help fellow Godot developers!
 <!-- Grid -->
-| [![Video Thumbnail](https://github.com/user-attachments/assets/f2f5d89c-c643-4d89-b6b2-4fd618c9b016)](https://www.youtube.com/watch?v=3BrYFAetCyo) |
-| --- |
-| **[Seus PROBLEMAS com SHAKE nos jogos acabaram](https://www.youtube.com/watch?v=3BrYFAetCyo)** |
+| [![Video Thumbnail](https://github.com/user-attachments/assets/f2f5d89c-c643-4d89-b6b2-4fd618c9b016)](https://www.youtube.com/watch?v=3BrYFAetCyo) | [![Video Thumbnail](https://github.com/user-attachments/assets/a4ab9611-a34f-46e1-8ccd-eed673c31670)](https://youtu.be/OMDBeRECzAU) |
+| --- | --- |
+| **[Seus PROBLEMAS com SHAKE nos jogos acabaram](https://www.youtube.com/watch?v=3BrYFAetCyo)** | **[Screen shake fácil na Godot 4- Shaker](https://youtu.be/OMDBeRECzAU)** |
 # Pages
 
 Here's a list of available wiki pages for the Godot Shaker plugin:
