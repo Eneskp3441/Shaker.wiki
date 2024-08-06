@@ -10,8 +10,10 @@ As the community grows and users create tutorials, they will be added here to he
 
 Stay tuned for future updates, and feel free to contribute your own guides or tutorials to help fellow Godot developers!
 <!-- Grid -->
-| [![Video Thumbnail](https://github.com/user-attachments/assets/8946900f-0b19-4f94-91da-cb7190f30ce1)](https://youtu.be/aK7gqLX_37Y) | [![Video Thumbnail](https://github.com/user-attachments/assets/9bdb2ed9-e208-4df8-a564-b2200f4b3eb2)](https://youtu.be/1XT_NZZGmm4)
+| [![Video Thumbnail](https://github.com/user-attachments/assets/99547d03-93a9-47a2-bfc1-9543a7da4e45)](https://youtu.be/m5SQhXmtTiU?si=Shc5ORIsyaX1-ub3) | [![Video Thumbnail](https://github.com/user-attachments/assets/908375ee-e706-4708-860b-0875fa7505bc)](https://youtu.be/Xh0O5odqPOs?si=U8ReADInqFGQ1ThQ)
 | --- | --- |
+| **[Godot 3D Smooth Screen Shake Tutorial](https://youtu.be/m5SQhXmtTiU?si=Shc5ORIsyaX1-ub3)** | **[Godot 3D Screen Shake Tutorial Emitters/Receivers](https://youtu.be/Xh0O5odqPOs?si=U8ReADInqFGQ1ThQ)** |
+| [![Video Thumbnail](https://github.com/user-attachments/assets/8946900f-0b19-4f94-91da-cb7190f30ce1)](https://youtu.be/aK7gqLX_37Y) | [![Video Thumbnail](https://github.com/user-attachments/assets/9bdb2ed9-e208-4df8-a564-b2200f4b3eb2)](https://youtu.be/1XT_NZZGmm4)
 | **[Godot 2D Screen Shake Tutorial](https://youtu.be/aK7gqLX_37Y)** | **[Godot 2D Screen Shake Tutorial - Shaker Emitters/Receivers](https://youtu.be/1XT_NZZGmm4)** |
 | [![Video Thumbnail](https://github.com/user-attachments/assets/f2f5d89c-c643-4d89-b6b2-4fd618c9b016)](https://www.youtube.com/watch?v=3BrYFAetCyo) | [![Video Thumbnail](https://github.com/user-attachments/assets/a4ab9611-a34f-46e1-8ccd-eed673c31670)](https://youtu.be/OMDBeRECzAU) |
 | **[Seus PROBLEMAS com SHAKE nos jogos acabaram](https://www.youtube.com/watch?v=3BrYFAetCyo)** | **[Screen shake fácil na Godot 4- Shaker](https://youtu.be/OMDBeRECzAU)** |
